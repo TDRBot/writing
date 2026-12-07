@@ -1,0 +1,16 @@
+body {
+	margin: 24px;
+	margin-right: 35%;
+}
+
+.spoiler {
+	background-color: black;
+	color: black;
+	outline: 5px solid black;
+	padding: 5px;
+	border-radius: 15px;
+}
+
+.spoiler:active {
+	color: white;
+}
